@@ -26,3 +26,8 @@ htmlcov/
 .vscode/
 .idea/
 .DS_Store
+
+# Other
+.ipynb_checkpoints/
+
+dataset/
