@@ -1,5 +1,7 @@
 # Variational Autoencoder (VAE) on MNIST
 
+<img width="1190" height="369" alt="output" src="https://github.com/user-attachments/assets/ce193d00-6ace-4158-91be-b40872a424ab" />
+
 A simple PyTorch implementation of a Variational Autoencoder (VAE) trained on the MNIST dataset. Although this is a minimal implementation built primarily for learning and intuition, it serves its purpose well, it is really cool to see how a model with just two linear layers in the encoder and two linear layers in the decoder is enough to get good results on a simple dataset like MNIST.
 
 > **Prerequisite:** Before diving into VAEs, it is important to understand how a standard **Autoencoder** (encoder-decoder architecture) works.
