@@ -24,7 +24,7 @@ class VAE(nn.Module):
         return mu, sigma
 
     def decode(self, z):
-        h = self.z_2hid(z)
+        h = self.relu(self.z_2hid(z))
         img = self.hid_2img(h)
         
         return torch.sigmoid(img) # image pixel values are between 0 and 1
